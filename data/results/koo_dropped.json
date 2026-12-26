@@ -1,0 +1,88 @@
+{
+  "rules": {
+    "min_posts": 40,
+    "min_span_days": 365,
+    "max_posts_per_active_day": 15,
+    "max_repeat_share": 0.3,
+    "max_politics_share": 0.2,
+    "min_median_likes_7d": 3
+  },
+  "funnel": [
+    [
+      "all creators",
+      584722
+    ],
+    [
+      "40+ posts",
+      44400
+    ],
+    [
+      "365+ days of history",
+      24465
+    ],
+    [
+      "at most 15 posts a day",
+      24216
+    ],
+    [
+      "at most 30% repeated text",
+      19260
+    ],
+    [
+      "at most 20% politics",
+      15644
+    ],
+    [
+      "3+ likes on a typical post",
+      110
+    ]
+  ],
+  "sensitivity": {
+    "max_posts_per_active_day=8": 110,
+    "max_posts_per_active_day=30": 110,
+    "max_repeat_share=0.15": 96,
+    "max_repeat_share=0.5": 114,
+    "max_politics_share=0.1": 83,
+    "max_politics_share=0.35": 142,
+    "min_median_likes_7d=1": 583,
+    "min_median_likes_7d=5": 54,
+    "min_median_likes_7d=10": 23
+  },
+  "like_quality": {
+    "likes_matched_to_a_post": 0.7779494869572346,
+    "likes_before_the_post": 0.4999122291867469,
+    "likes_within_1h": 0.09009931795100602,
+    "likes_within_24h": 0.5000877708132531,
+    "likes_within_72h": 0.5000877708132531,
+    "likes_within_7d": 0.5000877708132531,
+    "likes_within_30d": 0.5000877708132531,
+    "repeat_like_rows_in_first_5m": 0.5853364
+  },
+  "active": {
+    "2022-04-01": 85,
+    "2022-10-01": 74,
+    "2023-03-15": 56,
+    "2023-07-15": 3,
+    "2023-08-15": 0
+  },
+  "topics": {
+    "study and college": 1,
+    "cricket and sport": 2,
+    "fitness and health": 3,
+    "travel and outdoors": 0,
+    "food": 0,
+    "beauty and skin": 0,
+    "film and music": 4,
+    "tech": 2,
+    "motivation and quotes": 16
+  },
+  "fans_percentiles": [
+    326,
+    965,
+    2036,
+    4093,
+    6113,
+    10283
+  ],
+  "note": "The 110 in this funnel relied on like times that proved artificial. Recounted by distinct likers per post, ignoring times: 241 creators pass (1147/436/241/124 at 1/2/3/5+ likers). Koo was dropped."
+}

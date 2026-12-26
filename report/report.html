@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>On the Table: report</title><link rel="stylesheet" href="report.css"><body>
+
+<section class="p1">
+<header><p class="kick">EnCode 2027 · Live2.ai · Spend It Right</p><h1>On the Table</h1><p class="lead">A brand manager types one sentence. The budget becomes a table, every paid post becomes a slip of paper on it, and a slip’s area is its price.</p></header>
+<figure class="wide"><img src="pictures/desktop-plan.png" alt="The plan for a sunscreen goal with ten lakh rupees"><figcaption>“We are launching a sunscreen for college students and we have ₹ 10 lakh.” White slips are paid now. Pink slips are held until the creator’s first post is in. Yellow slips are what the plan gave up. The violet stamp shows an agent changed something.</figcaption></figure>
+<div class="cols"><div>
+<h2>What the manager does</h2>
+<p>There is no form and no filter. The page asks one question at most, and only if the answer would move at least 15% of the money. The manager can drag the table’s edge, or say “cut the budget to ₹ 6,00,000”, “why not Beauty 25?” or “bade creators nahi chahiye”. The recommendation rewrites itself with the old figures struck out.</p>
+<p>Planning day is 15 March 2019. On approval the plan goes into a sealed envelope. Opening it shows what those creators’ next posts really got, next to a table that spent the same money on the most followed creators.</p>
+</div><div>
+<h2>What we found</h2>
+<ul>
+<li>Our forecasts miss by less than the two required baselines on later posts: 19% less than the creator’s recent average and 7% less than a language model given the same facts.</li>
+<li>An 80% range held 79.9% of posts in March and 77.0% in a final exam on posts we had never used.</li>
+<li>The website’s own plans beat the most followed creators in 80 of 88 replays, then in 84 of 88 in the final exam.</li>
+<li>Three ideas did <b>not</b> bring extra views: holding money back, chasing growing topics, and marking down odd-looking creators. We kept each for another reason and say which on page 4.</li>
+</ul></div></div>
+</section>
+
+<section>
+<h2 class="big">1. Data</h2>
+<div class="cols"><div>
+<p><b>Source.</b> YouNiverse (EPFL, CC BY 4.0), the raw version from before its English-only filter. We scanned 85.4 million videos and kept channels whose titles use Indian languages, places or words. 2,987 Indian creators pass our rules: at least 40 posts in two years, a year of history, still active, no news, politics, labels or TV. In a hand check of 100, about 2 were probably not based in India and about 12 were companies. The website removes companies by an automatic rule and offers 1,352 creators in 22 subjects.</p>
+<p><b>Real and simulated.</b> Views, likes, dates, titles and weekly follower counts are real and public. <b>Prices are assumed</b> from followers alone: ₹12,000, ₹40,000, ₹1,20,000 or ₹3,00,000 a post. The brands are made up. The posts are the creators’ ordinary posts, not paid ones.</p>
+<p><b>Names.</b> Creators appear as “Travel 06”. No name, channel id or title is in the website, the repository or anything sent to a language model. We contacted nobody.</p>
+</div><div>
+<h3>What was known on the day</h3>
+<p>Views were counted once, between 29 October and 23 November 2019. By 15 March the middle channel had only 80% of the views later counted for posts it had already made. Using the autumn number would leak the future.</p>
+<p>So we rebuild each post’s views as of the planning day, from the channel’s real weekly totals. Follower counts are the weekly readings of that date. Whether a creator qualifies is also decided as of that date. A test deletes everything after the planning day and checks that all clues stay identical.</p>
+<p><b>Recorded later, as the brief asks us to say:</b> per-post views on past dates are rebuilt, not observed. Likes and titles are from autumn 2019. Channels deleted before then are missing.</p>
+</div></div>
+<table><thead><tr><th>Planning day</th><th>Used for</th><th>Training posts</th><th>Later posts</th><th>Creators</th></tr></thead><tbody>
+<tr><td>15 August and 15 December 2018</td><td>Every design choice</td><td></td><td></td><td></td></tr>
+<tr><td><b>15 March 2019</b></td><td>Test, run once after the code was fixed</td><td>103,751</td><td>52,930</td><td>2,272</td></tr>
+<tr><td><b>2 August 2019</b></td><td>Final exam, run once at the very end</td><td>146,056</td><td>57,825</td><td>2,520</td></tr>
+</tbody></table>
+<h2 class="big">2. Model</h2>
+<div class="cols"><div>
+<p><b>Influencer Intel</b> predicts the views of a creator’s next posts, with a low and a high. It has two layers: a straight-line model on the log of recent results, fitted to the smallest absolute error, then small boosted trees on what is left, one each for the 10%, 50% and 90% points. Ranges are widened until they hold 80% of the newest training posts, separately for steady and jumpy creators.</p>
+</div><div>
+<p>The clues are the creator’s usual over 10, 30 and 100 posts, how those views arrived, follower growth, posting rhythm, and how their posts on each topic did against their own normal. It never sees a future title. Every creator counts equally, and 10% are never trained on. An exact solver then finds the mix of whole posts with the most expected views under the budget: at least 4 creators, at most 3 posts each, at most 35% on one.</p>
+</div></div>
+</section>
+
+<section>
+<h2 class="big">3. Do the predictions work?</h2>
+<h3>Later posts, against simple guesses</h3>
+<div class="pair"><svg viewBox="0 0 330 178" role="img" aria-label="15 March test: typical miss of each guess"><text class="t" x="0" y="13">15 March test</text><path class="grid" d="M148.0 26V158"/><text class="ax" x="148.0" y="172" text-anchor="middle">2×</text><path class="grid" d="M212.2 26V158"/><text class="ax" x="212.2" y="172" text-anchor="middle">3×</text><path class="grid" d="M257.8 26V158"/><text class="ax" x="257.8" y="172" text-anchor="middle">4×</text><path class="grid" d="M293.1 26V158"/><text class="ax" x="293.1" y="172" text-anchor="middle">5×</text><path class="grid" d="M322.0 26V158"/><text class="ax" x="322.0" y="172" text-anchor="middle">6×</text><text class="la" x="0" y="46.5">Follower count only</text><path class="stem" d="M148.0 42H298.1"/><circle class="dot" cx="298.1" cy="42" r="5"/><text class="va" x="307.1" y="46.5">5.16×</text><text class="la" x="0" y="71.5">Creator’s recent average</text><path class="stem" d="M148.0 67H246.3"/><circle class="dot" cx="246.3" cy="67" r="5"/><text class="va" x="255.3" y="71.5">3.72×</text><text class="la" x="0" y="96.5">Creator’s usual (median)</text><path class="stem" d="M148.0 92H226.4"/><circle class="dot" cx="226.4" cy="92" r="5"/><text class="va" x="235.4" y="96.5">3.28×</text><text class="la" x="0" y="121.5">Usual, with hindsight*</text><path class="stem" d="M148.0 117H208.5"/><circle class="dot" cx="208.5" cy="117" r="5"/><text class="va" x="217.5" y="121.5">2.93×</text><text class="me" x="0" y="146.5">Our model</text><path class="stem on" d="M148.0 142H205.8"/><circle class="dot on" cx="205.8" cy="142" r="5"/><text class="me" x="214.8" y="146.5">2.88×</text></svg><svg viewBox="0 0 330 178" role="img" aria-label="Final exam, 2 August: typical miss of each guess"><text class="t" x="0" y="13">Final exam, 2 August</text><path class="grid" d="M148.0 26V158"/><text class="ax" x="148.0" y="172" text-anchor="middle">2×</text><path class="grid" d="M212.2 26V158"/><text class="ax" x="212.2" y="172" text-anchor="middle">3×</text><path class="grid" d="M257.8 26V158"/><text class="ax" x="257.8" y="172" text-anchor="middle">4×</text><path class="grid" d="M293.1 26V158"/><text class="ax" x="293.1" y="172" text-anchor="middle">5×</text><path class="grid" d="M322.0 26V158"/><text class="ax" x="322.0" y="172" text-anchor="middle">6×</text><text class="la" x="0" y="46.5">Follower count only</text><path class="stem" d="M148.0 42H299.0"/><circle class="dot" cx="299.0" cy="42" r="5"/><text class="va" x="308.0" y="46.5">5.19×</text><text class="la" x="0" y="71.5">Creator’s recent average</text><path class="stem" d="M148.0 67H229.2"/><circle class="dot" cx="229.2" cy="67" r="5"/><text class="va" x="238.2" y="71.5">3.34×</text><text class="la" x="0" y="96.5">Creator’s usual (median)</text><path class="stem" d="M148.0 92H213.8"/><circle class="dot" cx="213.8" cy="92" r="5"/><text class="va" x="222.8" y="96.5">3.03×</text><text class="la" x="0" y="121.5">Usual, with hindsight*</text><path class="stem" d="M148.0 117H190.2"/><circle class="dot" cx="190.2" cy="117" r="5"/><text class="va" x="199.2" y="121.5">2.61×</text><text class="me" x="0" y="146.5">Our model</text><path class="stem on" d="M148.0 142H196.1"/><circle class="dot on" cx="196.1" cy="142" r="5"/><text class="me" x="205.1" y="146.5">2.71×</text></svg></div>
+<p class="note">Typical miss: how many times too high or too low, every creator counting equally. Lower is better. Each simple guess first gets its best single correction. *Allowed to see the autumn count of older posts, which no planner could.</p>
+<table><thead><tr><th></th><th>15 March test</th><th>Final exam</th></tr></thead><tbody>
+<tr><td>Our error is smaller than the creator’s <b>recent average</b> by</td><td>19%</td><td>17%</td></tr>
+<tr><td>Our error is smaller than the creator’s <b>usual</b> by</td><td>11%</td><td>10%</td></tr>
+<tr><td><b>80% range</b>: later posts inside</td><td>79.9%</td><td>77.0%</td></tr>
+<tr><td>Below the range / above it</td><td>11.5% / 8.6%</td><td>17.1% / 5.9%</td></tr>
+<tr><td>Creators never seen in training: inside the range</td><td>81.5%</td><td>78.3%</td></tr>
+<tr><td><b>Picks</b>: views against the most followed, same budget and prices</td><td>3.13×</td><td>2.49×</td></tr>
+<tr><td>Picks beat the most followed in</td><td>98.5%</td><td>97.5%</td></tr>
+</tbody></table>
+<div class="cols"><div>
+<h3>Against a language model</h3>
+<p>We gave gpt-oss-120b every clue our model has, in plain units, for 240 creators and 5,513 later posts. Creators were “Creator A, B, C”.</p>
+<table class="slim"><thead><tr><th></th><th>Ours</th><th>Language model</th></tr></thead><tbody>
+<tr><td>Typical miss</td><td>3.03×</td><td>3.3×</td></tr>
+<tr><td>80% range held</td><td>80.8%</td><td>56.1%</td></tr>
+<tr><td>Picks against the most followed</td><td>2.88×</td><td>2.58×</td></tr>
+</tbody></table>
+<p>Our error is 7% smaller (95% range 4% to 10%). The lead is modest. The clear gap is confidence: its ranges are far too narrow.</p>
+</div><div>
+<h3>Where it falls short</h3>
+<ul>
+<li><b>The final exam’s range held 77.0%, not 80%.</b> We had expected this: we forecast seven-month views, but these posts were 42 to 101 days old when counted. The middle creator got 0.76× the forecast.</li>
+<li>We had planned a second reading that corrects for age. Our method cannot see past the day posts were counted, so it returned the same numbers. That check failed to add anything.</li>
+<li><b>Most of the gain in picks comes from using views instead of followers.</b> Our solver with only the creator’s usual already reaches 2.92× in March and 2.46× in the exam.</li>
+<li><b>Some of it is luck.</b> We rebuilt everything with the training rows in another order. Errors, ranges and wins stayed the same to within 0.2 points, but the exam’s picks moved from 2.49× to 2.7×.</li>
+<li><b>One post is very hard to call.</b> From low to high, a range spans about 12 times for steady creators and 129 times for jumpy ones.</li>
+</ul></div></div>
+</section>
+
+<section>
+<h2 class="big">4. Three agents, one answer</h2>
+<p class="lead2">They do disagree. We settle it with one rule: <b>an agent gets as much power over the money as it has earned on later posts.</b> The manager sees one plan. A disagreement appears only where it changed something, with what it cost and a button to overrule it.</p>
+<table class="agents"><thead><tr><th>Agent</th><th>What it proved</th><th>So what it may do</th></tr></thead><tbody>
+<tr><td><b>Influencer Intel</b><br>next posts, with a range</td><td>Closer than any guess a planner could have made on the day, on both tests. Its error is 11% and 10% below the creator’s usual.</td><td>Its forecast decides who is paid and how much.</td></tr>
+<tr><td><b>Campaign Auditor</b><br>five checks against the creator’s own past and similar creators</td><td>YouTube removed spam subscribers on 13 and 14 December 2018. Using only earlier data, 11.4% of the creators we flagged then lost followers, against 1.5% of the rest (105 flagged). A simple jump rule showed nothing.</td><td>Counts a doubted forecast at half, or keeps the creator out if they then lose their place. Always “check this first”, never an accusation. “I have seen their statistics” lifts it.</td></tr>
+<tr><td><b>Trend Scout</b><br>which topics will grow in 3 to 6 weeks</td><td>12.3 of its 20 topics grew, over 7 dates; last month’s fastest growers: 1.6. In the final exam 14 against 2. But a growing topic did not bring a creator more views.</td><td>Says what to make, only to creators who already cover it. May bring in one creator below the line, for at most 1% of the plan’s views.</td></tr>
+</tbody></table>
+<div class="cols"><div>
+<h3>In the sunscreen plan</h3>
+<p>Intel ranked Sport 01 just below the line. The Scout wanted them because “IPL” had an 84% chance to keep growing. They went on the table with the Scout’s stamp, at a stated cost of about 21,600 views. In the envelope, their post got 3.1 lakh views against 14,100 expected. One lucky post proves nothing, which is why we replayed many plans.</p>
+<h3>Was each agent worth it?</h3>
+<p>We replayed 88 plans on each date, every subject at four budgets, and took each agent out. <b>Without the Auditor</b> the plans it changed would have got +7.7% views in March (9 plans) and +2.1% in the exam (5). Few plans, so unsure: with training rows in another order it was +0.1% and +5.8%. It never paid for itself in views: it is insurance. <b>Without the Scout</b>: +1.7% (11 plans) and +0.3% (21).</p>
+</div><div>
+<h3>Money that waits</h3>
+<p>A creator with several posts is paid for the first. The rest is held until post 1 passes a stated mark: the point where their updated forecast falls below the best other use of that money. Against paying everything upfront this changed views by +1.0% in March and +0.0% in the exam. So we never sell it as a booster. It gives control at no cost.</p>
+<p>It also prevents a common mistake. Dropping everyone whose first post misses its forecast changes views by −3.3% and −9.0%, because one weak post says little about the next.</p>
+</div></div>
+<h3>The whole product, replayed: 22 plans at ₹10,00,000</h3>
+<div class="stripbox"><svg viewBox="0 0 690 150" role="img" aria-label="Views of 22 plans against the most followed creators, on both tests"><path class="grid" d="M128.0 8V128"/><text class="ax" x="128.0" y="143" text-anchor="middle">0.5×</text><path class="one" d="M231.0 8V128"/><text class="ax" x="231.0" y="143" text-anchor="middle">1×</text><path class="grid" d="M333.9 8V128"/><text class="ax" x="333.9" y="143" text-anchor="middle">2×</text><path class="grid" d="M470.1 8V128"/><text class="ax" x="470.1" y="143" text-anchor="middle">5×</text><path class="grid" d="M573.0 8V128"/><text class="ax" x="573.0" y="143" text-anchor="middle">10×</text><path class="grid" d="M676.0 8V128"/><text class="ax" x="676.0" y="143" text-anchor="middle">20×</text><text class="la" x="0" y="45">15 March test</text><circle class="dot low" cx="164.7" cy="40" r="4.6"/><text class="va" x="170.7" y="61" text-anchor="end">study and college</text><circle class="dot on" cx="239.6" cy="40" r="4.6"/><circle class="dot on" cx="245.1" cy="51" r="4.6"/><circle class="dot on" cx="249.1" cy="29" r="4.6"/><circle class="dot on" cx="253.0" cy="40" r="4.6"/><circle class="dot on" cx="259.3" cy="51" r="4.6"/><circle class="dot on" cx="292.2" cy="40" r="4.6"/><circle class="dot on" cx="311.5" cy="40" r="4.6"/><circle class="dot on" cx="314.1" cy="51" r="4.6"/><circle class="dot on" cx="319.1" cy="29" r="4.6"/><circle class="dot on" cx="331.7" cy="40" r="4.6"/><circle class="dot on" cx="341.2" cy="51" r="4.6"/><circle class="dot on" cx="361.6" cy="40" r="4.6"/><circle class="dot on" cx="375.2" cy="40" r="4.6"/><circle class="dot on" cx="402.8" cy="40" r="4.6"/><circle class="dot on" cx="409.7" cy="51" r="4.6"/><circle class="dot on" cx="419.2" cy="40" r="4.6"/><circle class="dot on" cx="420.8" cy="51" r="4.6"/><circle class="dot on" cx="440.9" cy="40" r="4.6"/><circle class="dot on" cx="499.1" cy="40" r="4.6"/><circle class="dot on" cx="547.7" cy="40" r="4.6"/><circle class="dot on" cx="555.2" cy="51" r="4.6"/><text class="la" x="0" y="101">Final exam</text><circle class="dot low" cx="196.0" cy="96" r="4.6"/><text class="va" x="202.0" y="117" text-anchor="end">beauty and skin</text><circle class="dot on" cx="239.6" cy="96" r="4.6"/><circle class="dot on" cx="288.2" cy="96" r="4.6"/><circle class="dot on" cx="290.2" cy="107" r="4.6"/><circle class="dot on" cx="298.9" cy="85" r="4.6"/><circle class="dot on" cx="306.3" cy="96" r="4.6"/><circle class="dot on" cx="307.2" cy="107" r="4.6"/><circle class="dot on" cx="330.9" cy="96" r="4.6"/><circle class="dot on" cx="347.4" cy="96" r="4.6"/><circle class="dot on" cx="414.9" cy="96" r="4.6"/><circle class="dot on" cx="416.6" cy="107" r="4.6"/><circle class="dot on" cx="426.1" cy="96" r="4.6"/><circle class="dot on" cx="441.7" cy="96" r="4.6"/><circle class="dot on" cx="452.7" cy="96" r="4.6"/><circle class="dot on" cx="461.8" cy="107" r="4.6"/><circle class="dot on" cx="463.4" cy="85" r="4.6"/><circle class="dot on" cx="482.0" cy="96" r="4.6"/><circle class="dot on" cx="486.6" cy="107" r="4.6"/><circle class="dot on" cx="541.9" cy="96" r="4.6"/><circle class="dot on" cx="555.7" cy="96" r="4.6"/><circle class="dot on" cx="642.4" cy="96" r="4.6"/><circle class="dot on" cx="682.0" cy="96" r="4.6"/></svg></div>
+<p class="note">Views each plan really got, divided by the views of the most followed creators for the same money. One dot per subject; right of the dark line our plan won. Over all 88 plans the middle result is 2.54× in March and 3.33× in the exam.</p>
+</section>
+
+<section>
+<h2 class="big">5. How it is built</h2>
+<div class="cols"><div>
+<p><b>On the page.</b> The solver, the three agents’ rules and the common requests run in the browser, so every change re-plans at once and an opened plan works without a connection. Plain HTML, CSS and JavaScript, no packages.</p>
+<p><b>The language model</b> reads the goal and unusual requests. It cannot bring in a figure: amounts are copied from the manager’s words and worked out by our code, and most answers are written by our code from the plan. In open answers a sentence is dropped if its figure is not in the facts, belongs to another creator, or promises something. If the free service is down, the page says so and reads simple goals by itself, in English and Hindi.</p>
+</div><div>
+<p><b>The seals.</b> On approval the plan gets a SHA-256 fingerprint. The file of real results has one too, published with the website’s data before anyone plans. The page checks both when the envelope opens, so neither side can be improved afterwards.</p>
+<p><b>Cost: ₹0.</b> Free tiers for hosting and the language model, training on a laptop.</p>
+<p><b>Reproduce.</b> <code>python3 reproduce.py</code> downloads the data, rebuilds every number in this report and compares it with the published files. <code>python3 reproduce.py quick</code> runs the website’s tests in seconds. Fingerprints of the code, taken before each one-time test, are in the repository.</p>
+</div></div>
+<div class="shots"><figure><img src="pictures/phone-table.png" alt="The plan on a phone"></figure><figure><img src="pictures/phone-why.png" alt="Asking why not Beauty 25"></figure><figure><img src="pictures/phone-first.png" alt="First posts are in"></figure><figure class="land"><img src="pictures/desktop-final.png" alt="Plan against the most followed creators"><figcaption>The envelope opened: 28 lakh views against 3 lakh for the most followed creators. One of our better cases; the dots on page 4 show the spread. The three phone screens show the plan, “why not Beauty 25?” and the held money after post 1.</figcaption></figure></div>
+<h2 class="big">6. Limits</h2>
+<div class="cols"><div><ul>
+<li><b>Old data.</b> 2017 to 2019, long videos, YouTube only. Short video and today’s prices are not in it. We would retrain on current data before real money is spent.</li>
+<li><b>Ordinary posts.</b> Nobody paid for them. Paid posts may do better or worse, and none of this measures sales.</li>
+<li><b>Assumed prices.</b> Picks depend on them. With a second, smoother price guess our picks still got 3.16× the most followed.</li>
+<li><b>Simulated early reading.</b> We have one view count per post, so in the envelope post 1’s final count stands in for its first reading. In our tests we blurred it at three levels, with the same conclusion.</li>
+</ul></div><div><ul>
+<li><b>The Auditor misses quiet cheating:</b> followers bought slowly or long ago, and views bought together with likes. We designed the planted fakes ourselves, so the December 2018 event is the stronger evidence, with small numbers.</li>
+<li><b>Overlap.</b> The replayed plans share creators, so 84 of 88 is less certain than it looks. We also adjusted the Scout’s 1% rule after seeing March replays. The final exam came after that.</li>
+<li><b>Coverage.</b> Channels with plain English titles are under-represented. Bengali, Kannada and Punjabi rarely have enough creators for a plan.</li>
+<li><b>The harder language-model round,</b> with worked examples, has not been run. The first round used up the free daily allowance.</li>
+</ul></div></div>
+<p class="src">Data: Ribeiro and West, YouNiverse (ICWSM 2021), CC BY 4.0. Daily views used to judge early readings: Zenodo 14602718, CC BY 4.0. Purge of December 2018: 9to5Google and Tubefilter. Fonts: Khand, Mukta, Kalam (OFL).</p>
+</section>
+</body></html>

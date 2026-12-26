@@ -1,0 +1,218 @@
+[
+ {
+  "words": "We are launching a sunscreen for college students and we have ₹ 10 lakh.",
+  "reading": {
+   "is_goal": true,
+   "title": "Sunscreen for college students",
+   "budget_words": "₹ 10 lakh",
+   "groups": [
+    {
+     "role": "product",
+     "subjects": [
+      "beauty and skin"
+     ]
+    },
+    {
+     "role": "audience",
+     "subjects": [
+      "study and college"
+     ]
+    },
+    {
+     "role": "moment",
+     "subjects": [
+      "travel and outdoors",
+      "sport"
+     ]
+    }
+   ],
+   "avoid": [
+    "adult content"
+   ],
+   "languages": [],
+   "size": "any",
+   "doubt": {
+    "question": "Is it meant for everyday use or for outdoor sports?",
+    "assumed": "Everyday use",
+    "other": "Outdoor sports",
+    "groups": [
+     {
+      "role": "product",
+      "subjects": [
+       "beauty and skin"
+      ]
+     },
+     {
+      "role": "audience",
+      "subjects": [
+       "study and college"
+      ]
+     },
+     {
+      "role": "moment",
+      "subjects": [
+       "sport",
+       "fitness and health"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "words": "Hamara naya gaming phone aa raha hai, chhe lakh hai apne paas, bade creators nahi chahiye.",
+  "reading": {
+   "is_goal": true,
+   "title": "Gaming phone for gamers",
+   "budget_words": "chhe lakh hai",
+   "groups": [
+    {
+     "role": "product",
+     "subjects": [
+      "tech"
+     ]
+    },
+    {
+     "role": "audience",
+     "subjects": [
+      "gaming"
+     ]
+    }
+   ],
+   "avoid": [
+    "adult content"
+   ],
+   "languages": [],
+   "size": "small",
+   "doubt": {
+    "question": "Is the phone for competitive gamers or casual gamers?",
+    "assumed": "Competitive gamers",
+    "other": "Casual gamers",
+    "groups": [
+     {
+      "role": "product",
+      "subjects": [
+       "tech"
+      ]
+     },
+     {
+      "role": "audience",
+      "subjects": [
+       "gaming"
+      ]
+     },
+     {
+      "role": "moment",
+      "subjects": [
+       "sport"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "words": "Earbuds launch, 12 lakh.",
+  "reading": {
+   "is_goal": true,
+   "title": "Earbuds for listeners",
+   "budget_words": "12 lakh",
+   "groups": [
+    {
+     "role": "product",
+     "subjects": [
+      "tech"
+     ]
+    },
+    {
+     "role": "audience",
+     "subjects": [
+      "music and dance"
+     ]
+    },
+    {
+     "role": "moment",
+     "subjects": [
+      "travel and outdoors",
+      "sport"
+     ]
+    }
+   ],
+   "avoid": [
+    "adult content"
+   ],
+   "languages": [],
+   "size": "any",
+   "doubt": {
+    "question": "Are the earbuds aimed at casual listeners or gamers?",
+    "assumed": "Casual listeners",
+    "other": "Gamers",
+    "groups": [
+     {
+      "role": "product",
+      "subjects": [
+       "tech"
+      ]
+     },
+     {
+      "role": "audience",
+      "subjects": [
+       "gaming"
+      ]
+     },
+     {
+      "role": "moment",
+      "subjects": [
+       "sport"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "words": "Organic fertiliser for small farmers, ₹6,00,000",
+  "reading": {
+   "is_goal": true,
+   "title": "Organic fertiliser for small farmers",
+   "groups": [
+    {
+     "role": "product",
+     "subjects": [
+      "farming and gardens"
+     ]
+    },
+    {
+     "role": "audience",
+     "subjects": [
+      "money and business"
+     ]
+    }
+   ],
+   "avoid": [
+    "adult content"
+   ],
+   "languages": [],
+   "size": "any",
+   "doubt": {
+    "question": "Is it mainly for paddy or other crops?",
+    "assumed": "Paddy",
+    "other": "Other crops",
+    "groups": [
+     {
+      "role": "product",
+      "subjects": [
+       "farming and gardens"
+      ]
+     },
+     {
+      "role": "audience",
+      "subjects": [
+       "money and business"
+      ]
+     }
+    ]
+   }
+  }
+ }
+]

@@ -1,0 +1,203 @@
+{
+ "today": "2019-03-15",
+ "results": "results.json",
+ "all": {
+  "plans": 88,
+  "subjects": 22,
+  "typical_views_vs_most_followed": 2.72,
+  "beats_most_followed": 0.977,
+  "counted_views_vs_most_followed": 2.54,
+  "beats_most_followed_counted": 0.909,
+  "counted_views_vs_forecast": 1.5,
+  "posts_inside_range": 0.873,
+  "held_money_moved_in": 9,
+  "moved_vs_paid_as_planned": 0.999,
+  "moving_helped_in": 4,
+  "auditor_changed": 9,
+  "views_without_auditor": 1.077,
+  "scout_changed": 11,
+  "views_without_scout": 1.017
+ },
+ "by_budget": {
+  "400000": {
+   "plans": 22,
+   "subjects": 22,
+   "typical_views_vs_most_followed": 4.33,
+   "beats_most_followed": 1,
+   "counted_views_vs_most_followed": 2.95,
+   "beats_most_followed_counted": 0.955,
+   "counted_views_vs_forecast": 1.41,
+   "posts_inside_range": 0.9,
+   "held_money_moved_in": 1,
+   "moved_vs_paid_as_planned": 0.964,
+   "moving_helped_in": 0,
+   "auditor_changed": 2,
+   "views_without_auditor": 1.028,
+   "scout_changed": 0,
+   "views_without_scout": null
+  },
+  "600000": {
+   "plans": 22,
+   "subjects": 22,
+   "typical_views_vs_most_followed": 2.68,
+   "beats_most_followed": 1,
+   "counted_views_vs_most_followed": 2.92,
+   "beats_most_followed_counted": 0.909,
+   "counted_views_vs_forecast": 1.53,
+   "posts_inside_range": 0.882,
+   "held_money_moved_in": 1,
+   "moved_vs_paid_as_planned": 1,
+   "moving_helped_in": 1,
+   "auditor_changed": 2,
+   "views_without_auditor": 1.09,
+   "scout_changed": 2,
+   "views_without_scout": 1.165
+  },
+  "1000000": {
+   "plans": 22,
+   "subjects": 22,
+   "typical_views_vs_most_followed": 2.62,
+   "beats_most_followed": 0.955,
+   "counted_views_vs_most_followed": 2.03,
+   "beats_most_followed_counted": 0.955,
+   "counted_views_vs_forecast": 1.51,
+   "posts_inside_range": 0.865,
+   "held_money_moved_in": 2,
+   "moved_vs_paid_as_planned": 0.768,
+   "moving_helped_in": 0,
+   "auditor_changed": 3,
+   "views_without_auditor": 1.077,
+   "scout_changed": 4,
+   "views_without_scout": 1.011
+  },
+  "1400000": {
+   "plans": 22,
+   "subjects": 22,
+   "typical_views_vs_most_followed": 2.31,
+   "beats_most_followed": 0.955,
+   "counted_views_vs_most_followed": 2.1,
+   "beats_most_followed_counted": 0.818,
+   "counted_views_vs_forecast": 1.61,
+   "posts_inside_range": 0.861,
+   "held_money_moved_in": 5,
+   "moved_vs_paid_as_planned": 1.004,
+   "moving_helped_in": 3,
+   "auditor_changed": 2,
+   "views_without_auditor": 1.078,
+   "scout_changed": 5,
+   "views_without_scout": 1.016
+  }
+ },
+ "at_10_lakh": [
+  [
+   "beauty and skin",
+   1.24,
+   1.06
+  ],
+  [
+   "study and college",
+   2.14,
+   0.64
+  ],
+  [
+   "travel and outdoors",
+   3.6,
+   3.18
+  ],
+  [
+   "sport",
+   1.6,
+   1.97
+  ],
+  [
+   "fitness and health",
+   1.14,
+   1.21
+  ],
+  [
+   "tech",
+   3.41,
+   3.59
+  ],
+  [
+   "food",
+   5.57,
+   8.87
+  ],
+  [
+   "gaming",
+   1.66,
+   2.1
+  ],
+  [
+   "comedy",
+   1.25,
+   1.16
+  ],
+  [
+   "music and dance",
+   2.8,
+   3.55
+  ],
+  [
+   "fashion",
+   4.96,
+   4.11
+  ],
+  [
+   "weddings and mehndi",
+   2.54,
+   8.43
+  ],
+  [
+   "parents and children",
+   5.93,
+   1.81
+  ],
+  [
+   "home and craft",
+   0.39,
+   1.13
+  ],
+  [
+   "cars and bikes",
+   2.71,
+   1.1
+  ],
+  [
+   "money and business",
+   1.19,
+   1.75
+  ],
+  [
+   "jobs and motivation",
+   12.71,
+   6.08
+  ],
+  [
+   "farming and gardens",
+   2.3,
+   2.64
+  ],
+  [
+   "faith and festivals",
+   4.87,
+   2.41
+  ],
+  [
+   "pets and animals",
+   2.78,
+   3.33
+  ],
+  [
+   "science and making",
+   1.06,
+   1.72
+  ],
+  [
+   "stories and poetry",
+   4.27,
+   1.51
+  ]
+ ]
+}

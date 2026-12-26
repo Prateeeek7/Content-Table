@@ -1,0 +1,178 @@
+{
+ "picked_topics": {
+  "trend scout": {
+   "everyone": {
+    "creators": 1767,
+    "posts": 15128,
+    "views": -0.084,
+    "range_95": [
+     -0.123,
+     -0.045
+    ]
+   },
+   "owner": {
+    "creators": 186,
+    "posts": 2471,
+    "views": -0.005,
+    "range_95": [
+     -0.141,
+     0.164
+    ]
+   },
+   "newcomer": {
+    "creators": 1143,
+    "posts": 3348,
+    "views": -0.143,
+    "range_95": [
+     -0.2,
+     -0.08
+    ]
+   }
+  },
+  "last month's fastest growers": {
+   "everyone": {
+    "creators": 617,
+    "posts": 4023,
+    "views": -0.076,
+    "range_95": [
+     -0.147,
+     -0.003
+    ]
+   },
+   "newcomer": {
+    "creators": 349,
+    "posts": 822,
+    "views": -0.194,
+    "range_95": [
+     -0.288,
+     -0.089
+    ]
+   }
+  },
+  "same season last year": {
+   "everyone": {
+    "creators": 1593,
+    "posts": 18727,
+    "views": -0.119,
+    "range_95": [
+     -0.158,
+     -0.078
+    ]
+   },
+   "owner": {
+    "creators": 217,
+    "posts": 5226,
+    "views": 0.052,
+    "range_95": [
+     -0.079,
+     0.202
+    ]
+   },
+   "newcomer": {
+    "creators": 978,
+    "posts": 3301,
+    "views": -0.162,
+    "range_95": [
+     -0.222,
+     -0.101
+    ]
+   }
+  },
+  "biggest topics now": {
+   "everyone": {
+    "creators": 2529,
+    "posts": 88440,
+    "views": -0.031,
+    "range_95": [
+     -0.059,
+     -0.002
+    ]
+   },
+   "owner": {
+    "creators": 1305,
+    "posts": 53127,
+    "views": 0.035,
+    "range_95": [
+     -0.007,
+     0.079
+    ]
+   },
+   "newcomer": {
+    "creators": 1138,
+    "posts": 4148,
+    "views": -0.129,
+    "range_95": [
+     -0.189,
+     -0.065
+    ]
+   }
+  },
+  "any topic": {
+   "everyone": {
+    "creators": 1627,
+    "posts": 10409,
+    "views": -0.062,
+    "range_95": [
+     -0.101,
+     -0.021
+    ]
+   },
+   "owner": {
+    "creators": 271,
+    "posts": 1984,
+    "views": 0.035,
+    "range_95": [
+     -0.088,
+     0.181
+    ]
+   },
+   "newcomer": {
+    "creators": 840,
+    "posts": 1514,
+    "views": -0.154,
+    "range_95": [
+     -0.219,
+     -0.086
+    ]
+   }
+  }
+ },
+ "one_own_topic_per_creator": {
+  "own topic with the best forecast": {
+   "creators": 2384,
+   "posts": 80017,
+   "views": 0.107,
+   "range_95": [
+    0.075,
+    0.139
+   ]
+  },
+  "own topic, fastest last month": {
+   "creators": 2375,
+   "posts": 70665,
+   "views": 0.119,
+   "range_95": [
+    0.09,
+    0.149
+   ]
+  },
+  "any own topic": {
+   "creators": 2412,
+   "posts": 75115,
+   "views": 0.092,
+   "range_95": [
+    0.065,
+    0.121
+   ]
+  },
+  "own topic with the worst forecast": {
+   "creators": 2306,
+   "posts": 67206,
+   "views": 0.123,
+   "range_95": [
+    0.09,
+    0.158
+   ]
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "creators": 2100,
+  "lost_followers": 0.0195,
+  "lost_in_a_normal_fortnight": 0.0005,
+  "by": {
+    "auditor": {
+      "flagged": 105,
+      "lost_if_flagged": 0.114,
+      "lost_if_not": 0.015,
+      "expected_from_growth_alone": 0.035,
+      "chance_of_this_by_luck": 0.0
+    },
+    "simple jump rule": {
+      "flagged": 105,
+      "lost_if_flagged": 0.019,
+      "lost_if_not": 0.02,
+      "expected_from_growth_alone": 0.012,
+      "chance_of_this_by_luck": 0.3735
+    },
+    "views per follower only": {
+      "flagged": 105,
+      "lost_if_flagged": 0.086,
+      "lost_if_not": 0.016,
+      "expected_from_growth_alone": 0.055,
+      "chance_of_this_by_luck": 0.0955
+    },
+    "follower_jump": {
+      "flagged": 25,
+      "lost_if_flagged": 0.16,
+      "lost_if_not": 0.018,
+      "expected_from_growth_alone": 0.031,
+      "chance_of_this_by_luck": 0.01
+    },
+    "follower_drift": {
+      "flagged": 25,
+      "lost_if_flagged": 0.08,
+      "lost_if_not": 0.019,
+      "expected_from_growth_alone": 0.024,
+      "chance_of_this_by_luck": 0.11
+    },
+    "quiet_audience": {
+      "flagged": 25,
+      "lost_if_flagged": 0.2,
+      "lost_if_not": 0.017,
+      "expected_from_growth_alone": 0.056,
+      "chance_of_this_by_luck": 0.02
+    },
+    "views_without_likes": {
+      "flagged": 25,
+      "lost_if_flagged": 0.08,
+      "lost_if_not": 0.019,
+      "expected_from_growth_alone": 0.028,
+      "chance_of_this_by_luck": 0.18
+    },
+    "views_without_followers": {
+      "flagged": 25,
+      "lost_if_flagged": 0.12,
+      "lost_if_not": 0.018,
+      "expected_from_growth_alone": 0.033,
+      "chance_of_this_by_luck": 0.025
+    }
+  }
+}

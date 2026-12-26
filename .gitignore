@@ -1,0 +1,8 @@
+data/raw/
+data/work/
+__pycache__/
+.env*
+.DS_Store
+reproduced/
+.wrangler/
+node_modules/

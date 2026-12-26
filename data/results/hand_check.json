@@ -1,0 +1,49 @@
+{
+  "method": "Random samples of qualifying creators, 100 each, judged by Claude from channel name and 4 titles. Not verified on YouTube.",
+  "first_rule": {
+    "seed": 7,
+    "clearly_not_indian": [
+      "K6",
+      "K50",
+      "K57",
+      "K68"
+    ],
+    "unclear": [
+      "K7",
+      "K28",
+      "K67",
+      "K77",
+      "K81"
+    ],
+    "company_or_label_about": 16,
+    "rejected_sampled": 40,
+    "rejected_but_probably_indian_about": 15
+  },
+  "final_rule": {
+    "seed": 2027,
+    "probably_not_based_in_india": [
+      "K19",
+      "K58"
+    ],
+    "unclear": [
+      "K5",
+      "K8",
+      "K54"
+    ],
+    "company_or_label_about": 12,
+    "which": [
+      "K1",
+      "K7",
+      "K14",
+      "K17",
+      "K25",
+      "K28",
+      "K30",
+      "K36",
+      "K43",
+      "K53",
+      "K79",
+      "K94"
+    ]
+  }
+}

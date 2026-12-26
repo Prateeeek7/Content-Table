@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>On the Table</title>
+<meta name="description" content="Say what you are launching and what you can spend. Get a creator plan laid out on a table, change it by talking, approve it, then check it against what really happened.">
+<meta name="theme-color" content="#7c2d22">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="app.webmanifest">
+<link rel="preload" href="fonts/khand-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/mukta-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="data/creators.json" as="fetch" crossorigin>
+</head>
+<body class="asking">
+<svg width="0" height="0" aria-hidden="true" class="defs">
+  <filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" result="d"/><feColorMatrix in="n" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -7 5.1" result="gaps"/><feComposite in="d" in2="gaps" operator="in"/></filter>
+</svg>
+
+<section id="start" aria-labelledby="question">
+  <form id="goal" class="memo" novalidate>
+    <div class="tape" aria-hidden="true"></div>
+    <p class="head"><b>On the Table</b><span>Planning day: 15 March 2019</span></p>
+    <h1><label id="question" for="words-goal">What are you launching, and what can you spend?</label></h1>
+    <textarea id="words-goal" rows="3" maxlength="400" enterkeyhint="go" autocomplete="off" aria-describedby="goal-help"></textarea>
+    <p id="goal-help" role="status"></p>
+    <div class="foot"><button type="submit" class="press" id="go">Lay out a plan</button><span>English, Hindi or a mix</span></div>
+  </form>
+  <div id="samples">
+    <svg class="clip" viewBox="0 0 120 78" aria-hidden="true"><path d="M44 40 37 9q-1-6 5-6h36q6 0 5 6l-7 31" fill="none" stroke="#dfe5e2" stroke-width="5"/><path d="M8 40h104l-9 32q-1 4-5 4H22q-4 0-5-4z" fill="#22262b"/><path d="M8 40h104l-2 8H10z" fill="#4a5058"/></svg>
+    <h2>Four goals to try</h2>
+    <ul></ul>
+  </div>
+  <svg class="chai" viewBox="0 0 220 220" aria-hidden="true"><circle cx="122" cy="126" r="82" fill="#6fae95"/><circle cx="108" cy="108" r="84" fill="#dff0e8"/><circle cx="108" cy="108" r="75" fill="#8fc4ae"/><circle cx="108" cy="108" r="70" fill="#a9592a"/><path d="M108 38a70 70 0 0 0-70 70q0 14 5 27a78 78 0 0 1 92-92q-13-5-27-5z" fill="#8a431c"/><ellipse cx="128" cy="132" rx="26" ry="17" transform="rotate(-38 128 132)" fill="#c47a45"/><ellipse cx="102" cy="150" rx="9" ry="6" fill="#c47a45"/></svg>
+  <svg class="biro" viewBox="0 0 420 34" aria-hidden="true"><path d="M20 26h384l10 6H40z" fill="#6fae95"/><path d="M0 14 34 6v18L4 17z" fill="#c9a24c"/><path d="M30 5h232v20H30z" fill="#fbfaf4"/><path d="M30 18h232v7H30z" fill="#dcdccf"/><path d="M258 2h142q14 0 14 13t-14 13H258z" fill="#1d3fae"/><path d="M258 19h156q-3 9-14 9H258z" fill="#14307f"/><path d="M286 7h112v5H286z" fill="#5f7cda"/></svg>
+</section>
+
+<main hidden>
+  <header>
+    <h1 id="title" tabindex="-1"></h1>
+    <p><span id="quote"></span> <button type="button" class="link" id="again">New goal</button></p>
+  </header>
+
+  <aside class="pad" aria-label="Recommendation">
+    <div class="tape" aria-hidden="true"></div>
+    <div class="sheet">
+      <div id="advice">
+        <form id="money" novalidate>
+          <label for="budget">Budget</label>
+          <input id="budget" name="budget" inputmode="text" autocomplete="off" spellcheck="false" aria-describedby="money-help">
+          <p id="money-help" role="status"></p>
+        </form>
+        <div id="words"></div>
+        <div class="buttons">
+          <button type="button" class="stamp-it" id="approve">Approve this plan</button>
+          <button type="button" id="undo" disabled>Undo</button>
+          <button type="button" id="reset" hidden>Start over</button>
+        </div>
+        <button type="button" class="link" id="more" aria-expanded="false" aria-controls="rest">Show why</button>
+        <div id="rest">
+          <section id="voices"></section>
+          <h2>What could prove this wrong</h2>
+          <p id="risk"></p>
+          <h2>How I read your goal</h2>
+          <p id="reading"></p>
+          <p id="calls" hidden></p>
+        </div>
+        <dl id="totals"></dl>
+        <p class="small">Views are forecasts from our own trained model. Prices are assumed. The creators are real Indian YouTube channels with their names hidden, and today is taken as 15 March 2019.</p>
+      </div>
+      <div id="detail" tabindex="-1" hidden></div>
+      <div id="done" tabindex="-1" hidden></div>
+    </div>
+    <div id="talk">
+      <div id="reply" hidden><button type="button" class="close" id="hush" aria-label="Close the answer">×</button><div role="status" id="answer"></div><div class="buttons" id="choices"></div></div>
+      <div id="ideas"></div>
+      <form id="ask" novalidate>
+        <label for="say-it" class="unseen">Ask about the plan or change it</label>
+        <input id="say-it" maxlength="300" autocomplete="off" enterkeyhint="send" placeholder="Ask, or change it…">
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </aside>
+
+  <section class="floor" aria-label="The table">
+    <div id="stage">
+      <div id="rule" aria-hidden="true"></div>
+      <div id="table" aria-hidden="true"><span id="bare"></span></div>
+      <h2 id="left-title">Left out, closest first</h2>
+      <ul id="slips" aria-label="Slips: paid now, held and left out"></ul>
+      <button type="button" id="pile"></button>
+      <div id="edge" role="slider" tabindex="0" aria-label="Budget. Drag the table edge, or use the arrow keys" aria-valuemin="100000"><span id="tag"></span></div>
+      <div id="after" hidden></div>
+    </div>
+  </section>
+</main>
+<dialog id="sheet" aria-label="Creator details"></dialog>
+<p id="say" class="unseen" role="status"></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>

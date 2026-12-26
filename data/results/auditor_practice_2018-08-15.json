@@ -1,0 +1,103 @@
+{
+  "today": "2018-08-15",
+  "creators": 1733,
+  "flagged_untouched": {
+    "auditor": 0.05,
+    "simple jump rule": 0.05,
+    "views per follower only": 0.05
+  },
+  "limits": {
+    "follower_jump": 0.7635,
+    "follower_drift": 0.5328,
+    "quiet_audience": 0.8569,
+    "views_without_likes": 3.4865,
+    "views_without_followers": 0.3073
+  },
+  "caught": {
+    "followers bought at once | 0.1": {
+      "auditor": 0.059,
+      "simple jump rule": 0.001,
+      "views per follower only": 0.013
+    },
+    "followers bought at once | 0.25": {
+      "auditor": 0.678,
+      "simple jump rule": 0.004,
+      "views per follower only": 0.029
+    },
+    "followers bought at once | 0.5": {
+      "auditor": 0.919,
+      "simple jump rule": 0.011,
+      "views per follower only": 0.052
+    },
+    "followers bought at once | 1.0": {
+      "auditor": 0.978,
+      "simple jump rule": 1.0,
+      "views per follower only": 0.137
+    },
+    "followers bought slowly | 0.1": {
+      "auditor": 0.008,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.012
+    },
+    "followers bought slowly | 0.25": {
+      "auditor": 0.075,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.03
+    },
+    "followers bought slowly | 0.5": {
+      "auditor": 0.279,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.053
+    },
+    "followers bought slowly | 1.0": {
+      "auditor": 0.607,
+      "simple jump rule": 0.001,
+      "views per follower only": 0.123
+    },
+    "followers bought long ago | 0.5": {
+      "auditor": 0.017,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.07
+    },
+    "followers bought long ago | 1.0": {
+      "auditor": 0.042,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.173
+    },
+    "followers bought long ago | 3.0": {
+      "auditor": 0.18,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.47
+    },
+    "views bought | 3": {
+      "auditor": 0.235,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.0
+    },
+    "views bought | 10": {
+      "auditor": 0.838,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.0
+    },
+    "views bought | 30": {
+      "auditor": 0.969,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.0
+    },
+    "views and likes bought | 3": {
+      "auditor": 0.08,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.0
+    },
+    "views and likes bought | 10": {
+      "auditor": 0.311,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.0
+    },
+    "views and likes bought | 30": {
+      "auditor": 0.519,
+      "simple jump rule": 0.0,
+      "views per follower only": 0.0
+    }
+  }
+}

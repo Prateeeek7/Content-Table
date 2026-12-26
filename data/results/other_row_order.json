@@ -1,0 +1,29 @@
+{
+ "what": "The whole pipeline rebuilt with the training rows in a different order. Same data, same code. Shows how far each number moves by chance.",
+ "2019-03-15": {
+  "typical_miss_times": 2.89,
+  "better_than_usual_by": 0.107,
+  "better_than_recent_average_by": 0.193,
+  "inside_80": 0.8,
+  "picks_vs_most_followed": 3.03,
+  "plans_beating_most_followed": 80,
+  "counted_views_vs_most_followed": 2.42,
+  "views_without_auditor": 1.001,
+  "auditor_changed": 10,
+  "views_without_scout": 1.016,
+  "scout_changed": 11
+ },
+ "2019-08-02": {
+  "typical_miss_times": 2.71,
+  "better_than_usual_by": 0.101,
+  "better_than_recent_average_by": 0.174,
+  "inside_80": 0.771,
+  "picks_vs_most_followed": 2.7,
+  "plans_beating_most_followed": 84,
+  "counted_views_vs_most_followed": 3.27,
+  "views_without_auditor": 1.058,
+  "auditor_changed": 7,
+  "views_without_scout": 1.003,
+  "scout_changed": 21
+ }
+}

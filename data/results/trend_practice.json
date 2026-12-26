@@ -1,0 +1,98 @@
+{
+ "dates": [
+  "2018-02-02",
+  "2018-03-02",
+  "2018-03-30",
+  "2018-04-27",
+  "2018-05-25",
+  "2018-06-22",
+  "2018-07-20",
+  "2018-08-17",
+  "2018-09-14",
+  "2018-10-12",
+  "2018-11-09",
+  "2018-12-07",
+  "2019-01-04",
+  "2019-02-01"
+ ],
+ "picks_each": 20,
+ "any_topic_grew": 0.32,
+ "by": {
+  "trend scout": {
+   "grew_of_20": 12.3,
+   "above_today_of_20": 13.6,
+   "in_top_tenth_of_20": 8.1,
+   "level_at_golive_times": 1.23,
+   "scout_better_on_dates": 0
+  },
+  "last month's fastest growers": {
+   "grew_of_20": 1.4,
+   "above_today_of_20": 1.4,
+   "in_top_tenth_of_20": 1.1,
+   "level_at_golive_times": 0.14,
+   "scout_better_on_dates": 14
+  },
+  "same season last year": {
+   "grew_of_20": 9.4,
+   "above_today_of_20": 10.5,
+   "in_top_tenth_of_20": 5.9,
+   "level_at_golive_times": 0.91,
+   "scout_better_on_dates": 13
+  },
+  "biggest topics now": {
+   "grew_of_20": 5.4,
+   "above_today_of_20": 7.3,
+   "in_top_tenth_of_20": 0.1,
+   "level_at_golive_times": 0.82,
+   "scout_better_on_dates": 14
+  },
+  "any topic": {
+   "grew_of_20": 6.2,
+   "above_today_of_20": 8.6,
+   "in_top_tenth_of_20": 2.3,
+   "level_at_golive_times": 0.85,
+   "scout_better_on_dates": 14
+  }
+ },
+ "chance_said_vs_happened": [
+  [
+   0.06,
+   0.06,
+   2446
+  ],
+  [
+   0.15,
+   0.17,
+   6038
+  ],
+  [
+   0.25,
+   0.28,
+   9334
+  ],
+  [
+   0.35,
+   0.38,
+   11047
+  ],
+  [
+   0.44,
+   0.46,
+   6311
+  ],
+  [
+   0.53,
+   0.54,
+   1146
+  ],
+  [
+   0.66,
+   0.76,
+   98
+  ]
+ ],
+ "rank_link": {
+  "trend scout": 0.423,
+  "last month's growth": -0.187
+ }
+}

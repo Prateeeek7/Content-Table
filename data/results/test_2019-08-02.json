@@ -1,0 +1,265 @@
+{
+  "today": "2019-08-02",
+  "training_posts": 146056,
+  "training_creators": 2130,
+  "test_posts": 57825,
+  "test_creators": 2520,
+  "error": {
+    "recent_average": {
+      "log10": 0.524,
+      "times": 3.34,
+      "new_creators_log10": 0.4706,
+      "model_better_by": [
+        0.173,
+        0.156,
+        0.19
+      ],
+      "creators_where_model_closer": 0.61
+    },
+    "usual": {
+      "log10": 0.4812,
+      "times": 3.03,
+      "new_creators_log10": 0.4416,
+      "model_better_by": [
+        0.099,
+        0.086,
+        0.113
+      ],
+      "creators_where_model_closer": 0.616
+    },
+    "autumn_usual": {
+      "log10": 0.416,
+      "times": 2.61,
+      "new_creators_log10": 0.3949,
+      "model_better_by": [
+        -0.042,
+        -0.056,
+        -0.028
+      ],
+      "creators_where_model_closer": 0.451
+    },
+    "followers_only": {
+      "log10": 0.7156,
+      "times": 5.19,
+      "new_creators_log10": 0.6737,
+      "model_better_by": [
+        0.394,
+        0.378,
+        0.409
+      ],
+      "creators_where_model_closer": 0.76
+    },
+    "model": {
+      "log10": 0.4334,
+      "times": 2.71,
+      "new_creators_log10": 0.4074,
+      "model_better_by": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "creators_where_model_closer": 0.0
+    }
+  },
+  "range": {
+    "inside_80": 0.77,
+    "below": 0.171,
+    "above": 0.059,
+    "steady_middling_jumpy": [
+      0.772,
+      0.77,
+      0.768
+    ],
+    "by_price": {
+      "12000": 0.776,
+      "40000": 0.76,
+      "120000": 0.774,
+      "300000": 0.78
+    },
+    "history_under_100_posts": 0.774,
+    "history_100_plus": 0.769,
+    "new_creators": 0.783,
+    "width_times": [
+      9.8,
+      26.6,
+      84.5
+    ],
+    "without_widening": 0.757
+  },
+  "picks": {
+    "random shortlists of 60": {
+      "autumn_usual": {
+        "views_vs_most_followed": 2.53,
+        "same_counting_averages": 2.26,
+        "beats_most_followed": 0.945,
+        "model_beats_it": 0.565,
+        "model_gain_over_it": 0.007,
+        "share_of_best_possible": 0.859
+      },
+      "followers_only": {
+        "views_vs_most_followed": 1.0,
+        "same_counting_averages": 1.0,
+        "beats_most_followed": 0.505,
+        "model_beats_it": 0.985,
+        "model_gain_over_it": 1.508,
+        "share_of_best_possible": 0.326
+      },
+      "hindsight": {
+        "views_vs_most_followed": 3.14,
+        "same_counting_averages": 2.53,
+        "beats_most_followed": 1.0,
+        "model_beats_it": 0.0,
+        "model_gain_over_it": -0.129,
+        "share_of_best_possible": 1.0
+      },
+      "model": {
+        "views_vs_most_followed": 2.49,
+        "same_counting_averages": 2.14,
+        "beats_most_followed": 0.975,
+        "model_beats_it": 0.0,
+        "model_gain_over_it": 0.0,
+        "share_of_best_possible": 0.871
+      },
+      "most_followed": {
+        "views_vs_most_followed": 1.0,
+        "same_counting_averages": 1.0,
+        "beats_most_followed": 0.0,
+        "model_beats_it": 0.975,
+        "model_gain_over_it": 1.491,
+        "share_of_best_possible": 0.318
+      },
+      "recent_average": {
+        "views_vs_most_followed": 2.17,
+        "same_counting_averages": 2.43,
+        "beats_most_followed": 0.915,
+        "model_beats_it": 0.805,
+        "model_gain_over_it": 0.134,
+        "share_of_best_possible": 0.748
+      },
+      "usual": {
+        "views_vs_most_followed": 2.46,
+        "same_counting_averages": 2.18,
+        "beats_most_followed": 0.95,
+        "model_beats_it": 0.61,
+        "model_gain_over_it": 0.022,
+        "share_of_best_possible": 0.843
+      }
+    },
+    "topic shortlists": {
+      "autumn_usual": {
+        "views_vs_most_followed": 3.06,
+        "same_counting_averages": 3.27,
+        "beats_most_followed": 1.0,
+        "model_beats_it": 0.5,
+        "model_gain_over_it": -0.025,
+        "share_of_best_possible": 0.789
+      },
+      "followers_only": {
+        "views_vs_most_followed": 1.01,
+        "same_counting_averages": 1.01,
+        "beats_most_followed": 0.7,
+        "model_beats_it": 1.0,
+        "model_gain_over_it": 4.225,
+        "share_of_best_possible": 0.176
+      },
+      "hindsight": {
+        "views_vs_most_followed": 4.16,
+        "same_counting_averages": 3.25,
+        "beats_most_followed": 1.0,
+        "model_beats_it": 0.0,
+        "model_gain_over_it": -0.247,
+        "share_of_best_possible": 1.0
+      },
+      "model": {
+        "views_vs_most_followed": 3.06,
+        "same_counting_averages": 2.82,
+        "beats_most_followed": 1.0,
+        "model_beats_it": 0.0,
+        "model_gain_over_it": 0.0,
+        "share_of_best_possible": 0.753
+      },
+      "most_followed": {
+        "views_vs_most_followed": 1.0,
+        "same_counting_averages": 1.0,
+        "beats_most_followed": 0.0,
+        "model_beats_it": 1.0,
+        "model_gain_over_it": 2.064,
+        "share_of_best_possible": 0.247
+      },
+      "recent_average": {
+        "views_vs_most_followed": 2.16,
+        "same_counting_averages": 2.71,
+        "beats_most_followed": 0.9,
+        "model_beats_it": 0.7,
+        "model_gain_over_it": 0.239,
+        "share_of_best_possible": 0.694
+      },
+      "usual": {
+        "views_vs_most_followed": 2.46,
+        "same_counting_averages": 2.8,
+        "beats_most_followed": 1.0,
+        "model_beats_it": 0.6,
+        "model_gain_over_it": 0.009,
+        "share_of_best_possible": 0.799
+      }
+    },
+    "random shortlists, smooth prices": {
+      "autumn_usual": {
+        "views_vs_most_followed": 3.97,
+        "same_counting_averages": 3.57,
+        "beats_most_followed": 0.975,
+        "model_beats_it": 0.53,
+        "model_gain_over_it": 0.004,
+        "share_of_best_possible": 0.871
+      },
+      "followers_only": {
+        "views_vs_most_followed": 1.0,
+        "same_counting_averages": 1.0,
+        "beats_most_followed": 0.305,
+        "model_beats_it": 0.97,
+        "model_gain_over_it": 3.232,
+        "share_of_best_possible": 0.188
+      },
+      "hindsight": {
+        "views_vs_most_followed": 4.94,
+        "same_counting_averages": 3.83,
+        "beats_most_followed": 1.0,
+        "model_beats_it": 0.0,
+        "model_gain_over_it": -0.115,
+        "share_of_best_possible": 1.0
+      },
+      "model": {
+        "views_vs_most_followed": 4.14,
+        "same_counting_averages": 3.29,
+        "beats_most_followed": 0.965,
+        "model_beats_it": 0.0,
+        "model_gain_over_it": 0.0,
+        "share_of_best_possible": 0.885
+      },
+      "most_followed": {
+        "views_vs_most_followed": 1.0,
+        "same_counting_averages": 1.0,
+        "beats_most_followed": 0.0,
+        "model_beats_it": 0.965,
+        "model_gain_over_it": 3.139,
+        "share_of_best_possible": 0.203
+      },
+      "recent_average": {
+        "views_vs_most_followed": 3.28,
+        "same_counting_averages": 4.56,
+        "beats_most_followed": 0.92,
+        "model_beats_it": 0.835,
+        "model_gain_over_it": 0.182,
+        "share_of_best_possible": 0.688
+      },
+      "usual": {
+        "views_vs_most_followed": 3.73,
+        "same_counting_averages": 3.25,
+        "beats_most_followed": 0.955,
+        "model_beats_it": 0.665,
+        "model_gain_over_it": 0.032,
+        "share_of_best_possible": 0.811
+      }
+    }
+  }
+}

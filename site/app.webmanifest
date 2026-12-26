@@ -1,0 +1,1 @@
+{ "name": "On the Table", "short_name": "On the Table", "description": "Creator plans laid out on a table", "start_url": "./", "display": "standalone", "background_color": "#7c2d22", "theme_color": "#7c2d22", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

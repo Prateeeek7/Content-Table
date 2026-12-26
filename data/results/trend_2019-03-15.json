@@ -1,0 +1,794 @@
+{
+ "today": "2019-03-15",
+ "topics": 2769,
+ "training_rows": 129538,
+ "any_topic_grew": 0.278,
+ "by": {
+  "trend scout": {
+   "grew": 13,
+   "above_today": 13,
+   "in_top_tenth": 12,
+   "growth": 0.671665333139976,
+   "growth_vs_today": 0.7044197397341604,
+   "picks": [
+    {
+     "topic": "summer",
+     "expected_times": 4.11,
+     "chance": 0.9,
+     "really_times": 3.56,
+     "month_before_times": 3.78
+    },
+    {
+     "topic": "mango",
+     "expected_times": 3.72,
+     "chance": 0.87,
+     "really_times": 4.58,
+     "month_before_times": 1.37
+    },
+    {
+     "topic": "ipl",
+     "expected_times": 3.15,
+     "chance": 0.84,
+     "really_times": 2.62,
+     "month_before_times": 2.11
+    },
+    {
+     "topic": "ice cream",
+     "expected_times": 2.42,
+     "chance": 0.82,
+     "really_times": 2.4,
+     "month_before_times": 1.43
+    },
+    {
+     "topic": "juice",
+     "expected_times": 1.87,
+     "chance": 0.76,
+     "really_times": 2.04,
+     "month_before_times": 1.51
+    },
+    {
+     "topic": "shake",
+     "expected_times": 1.58,
+     "chance": 0.76,
+     "really_times": 1.81,
+     "month_before_times": 1.11
+    },
+    {
+     "topic": "rooms",
+     "expected_times": 1.37,
+     "chance": 0.59,
+     "really_times": 0.74,
+     "month_before_times": 1.41
+    },
+    {
+     "topic": "prime",
+     "expected_times": 1.34,
+     "chance": 0.75,
+     "really_times": 0.9,
+     "month_before_times": 0.86
+    },
+    {
+     "topic": "till",
+     "expected_times": 1.27,
+     "chance": 0.66,
+     "really_times": 1.36,
+     "month_before_times": 0.73
+    },
+    {
+     "topic": "indians",
+     "expected_times": 1.24,
+     "chance": 0.52,
+     "really_times": 1.79,
+     "month_before_times": 1.44
+    },
+    {
+     "topic": "avengers",
+     "expected_times": 1.18,
+     "chance": 0.53,
+     "really_times": 5.98,
+     "month_before_times": 1.31
+    },
+    {
+     "topic": "dth",
+     "expected_times": 1.18,
+     "chance": 0.58,
+     "really_times": 0.83,
+     "month_before_times": 0.64
+    },
+    {
+     "topic": "jayanti",
+     "expected_times": 1.15,
+     "chance": 0.59,
+     "really_times": 2.08,
+     "month_before_times": 1.06
+    },
+    {
+     "topic": "urdu",
+     "expected_times": 1.12,
+     "chance": 0.55,
+     "really_times": 1.11,
+     "month_before_times": 1.38
+    },
+    {
+     "topic": "hanuman",
+     "expected_times": 1.11,
+     "chance": 0.56,
+     "really_times": 2.17,
+     "month_before_times": 0.7
+    },
+    {
+     "topic": "chal",
+     "expected_times": 1.1,
+     "chance": 0.61,
+     "really_times": 1.0,
+     "month_before_times": 1.06
+    },
+    {
+     "topic": "kulfi",
+     "expected_times": 1.08,
+     "chance": 0.56,
+     "really_times": 1.99,
+     "month_before_times": 1.49
+    },
+    {
+     "topic": "chicken dinner",
+     "expected_times": 1.08,
+     "chance": 0.53,
+     "really_times": 0.82,
+     "month_before_times": 0.97
+    },
+    {
+     "topic": "जल्दी",
+     "expected_times": 1.07,
+     "chance": 0.57,
+     "really_times": 0.74,
+     "month_before_times": 1.2
+    },
+    {
+     "topic": "खुशखबरी",
+     "expected_times": 1.06,
+     "chance": 0.51,
+     "really_times": 0.6,
+     "month_before_times": 0.93
+    }
+   ]
+  },
+  "last month's fastest growers": {
+   "grew": 0,
+   "above_today": 0,
+   "in_top_tenth": 0,
+   "growth": -2.820778519014148,
+   "growth_vs_today": -2.820778519014148,
+   "picks": [
+    {
+     "topic": "commander",
+     "expected_times": 0.1,
+     "chance": 0.03,
+     "really_times": 0.12,
+     "month_before_times": 24.13
+    },
+    {
+     "topic": "shivratri",
+     "expected_times": 0.06,
+     "chance": 0.01,
+     "really_times": 0.06,
+     "month_before_times": 22.37
+    },
+    {
+     "topic": "happy women",
+     "expected_times": 0.07,
+     "chance": 0.02,
+     "really_times": 0.05,
+     "month_before_times": 18.6
+    },
+    {
+     "topic": "अभिनंदन",
+     "expected_times": 0.14,
+     "chance": 0.07,
+     "really_times": 0.05,
+     "month_before_times": 18.6
+    },
+    {
+     "topic": "international women",
+     "expected_times": 0.07,
+     "chance": 0.02,
+     "really_times": 0.06,
+     "month_before_times": 17.42
+    },
+    {
+     "topic": "air strike",
+     "expected_times": 0.14,
+     "chance": 0.04,
+     "really_times": 0.16,
+     "month_before_times": 16.08
+    },
+    {
+     "topic": "varthaman",
+     "expected_times": 0.09,
+     "chance": 0.04,
+     "really_times": 0.06,
+     "month_before_times": 15.58
+    },
+    {
+     "topic": "mahashivratri",
+     "expected_times": 0.06,
+     "chance": 0.01,
+     "really_times": 0.08,
+     "month_before_times": 15.28
+    },
+    {
+     "topic": "navjot",
+     "expected_times": 0.15,
+     "chance": 0.04,
+     "really_times": 0.37,
+     "month_before_times": 9.55
+    },
+    {
+     "topic": "pilot",
+     "expected_times": 0.33,
+     "chance": 0.04,
+     "really_times": 0.14,
+     "month_before_times": 7.32
+    },
+    {
+     "topic": "rrb ntpc",
+     "expected_times": 0.27,
+     "chance": 0.14,
+     "really_times": 0.94,
+     "month_before_times": 7.32
+    },
+    {
+     "topic": "महाशिवरात्रि",
+     "expected_times": 0.08,
+     "chance": 0.02,
+     "really_times": 0.04,
+     "month_before_times": 7.18
+    },
+    {
+     "topic": "iaf",
+     "expected_times": 0.23,
+     "chance": 0.08,
+     "really_times": 0.08,
+     "month_before_times": 7.18
+    },
+    {
+     "topic": "ssc chsl",
+     "expected_times": 0.24,
+     "chance": 0.08,
+     "really_times": 0.64,
+     "month_before_times": 6.53
+    },
+    {
+     "topic": "holi",
+     "expected_times": 0.07,
+     "chance": 0.02,
+     "really_times": 0.08,
+     "month_before_times": 6.33
+    },
+    {
+     "topic": "captain marvel",
+     "expected_times": 0.39,
+     "chance": 0.27,
+     "really_times": 0.12,
+     "month_before_times": 5.83
+    },
+    {
+     "topic": "railway ntpc",
+     "expected_times": 0.32,
+     "chance": 0.17,
+     "really_times": 0.59,
+     "month_before_times": 5.63
+    },
+    {
+     "topic": "strikes",
+     "expected_times": 0.22,
+     "chance": 0.03,
+     "really_times": 0.26,
+     "month_before_times": 5.43
+    },
+    {
+     "topic": "pro unboxing",
+     "expected_times": 0.69,
+     "chance": 0.18,
+     "really_times": 0.83,
+     "month_before_times": 5.4
+    },
+    {
+     "topic": "akash ambani",
+     "expected_times": 0.2,
+     "chance": 0.14,
+     "really_times": 0.1,
+     "month_before_times": 5.36
+    }
+   ]
+  },
+  "same season last year": {
+   "grew": 11,
+   "above_today": 12,
+   "in_top_tenth": 9,
+   "growth": 0.360143598836022,
+   "growth_vs_today": 0.4421299793760342,
+   "picks": [
+    {
+     "topic": "max pro",
+     "expected_times": 0.71,
+     "chance": 0.28,
+     "really_times": 0.36,
+     "month_before_times": 0.65
+    },
+    {
+     "topic": "ipl",
+     "expected_times": 3.15,
+     "chance": 0.84,
+     "really_times": 2.62,
+     "month_before_times": 2.11
+    },
+    {
+     "topic": "kalank",
+     "expected_times": 0.38,
+     "chance": 0.24,
+     "really_times": 3.56,
+     "month_before_times": 4.3
+    },
+    {
+     "topic": "rrr",
+     "expected_times": 0.64,
+     "chance": 0.36,
+     "really_times": 0.58,
+     "month_before_times": 2.55
+    },
+    {
+     "topic": "mango",
+     "expected_times": 3.72,
+     "chance": 0.87,
+     "really_times": 4.58,
+     "month_before_times": 1.37
+    },
+    {
+     "topic": "avengers",
+     "expected_times": 1.18,
+     "chance": 0.53,
+     "really_times": 5.98,
+     "month_before_times": 1.31
+    },
+    {
+     "topic": "jail",
+     "expected_times": 0.93,
+     "chance": 0.29,
+     "really_times": 0.87,
+     "month_before_times": 0.97
+    },
+    {
+     "topic": "pubg mobile",
+     "expected_times": 0.99,
+     "chance": 0.55,
+     "really_times": 0.94,
+     "month_before_times": 1.05
+    },
+    {
+     "topic": "vicky kaushal",
+     "expected_times": 0.89,
+     "chance": 0.48,
+     "really_times": 0.72,
+     "month_before_times": 0.8
+    },
+    {
+     "topic": "gully",
+     "expected_times": 0.27,
+     "chance": 0.05,
+     "really_times": 0.2,
+     "month_before_times": 0.68
+    },
+    {
+     "topic": "एक्सप्रेस",
+     "expected_times": 0.81,
+     "chance": 0.33,
+     "really_times": 1.02,
+     "month_before_times": 1.17
+    },
+    {
+     "topic": "ice cream",
+     "expected_times": 2.42,
+     "chance": 0.82,
+     "really_times": 2.4,
+     "month_before_times": 1.43
+    },
+    {
+     "topic": "ranbir kapoor",
+     "expected_times": 0.78,
+     "chance": 0.33,
+     "really_times": 0.63,
+     "month_before_times": 2.08
+    },
+    {
+     "topic": "far",
+     "expected_times": 0.88,
+     "chance": 0.38,
+     "really_times": 0.74,
+     "month_before_times": 1.01
+    },
+    {
+     "topic": "shake",
+     "expected_times": 1.58,
+     "chance": 0.76,
+     "really_times": 1.81,
+     "month_before_times": 1.11
+    },
+    {
+     "topic": "indians",
+     "expected_times": 1.24,
+     "chance": 0.52,
+     "really_times": 1.79,
+     "month_before_times": 1.44
+    },
+    {
+     "topic": "summer",
+     "expected_times": 4.11,
+     "chance": 0.9,
+     "really_times": 3.56,
+     "month_before_times": 3.78
+    },
+    {
+     "topic": "deva",
+     "expected_times": 1.02,
+     "chance": 0.54,
+     "really_times": 0.99,
+     "month_before_times": 0.69
+    },
+    {
+     "topic": "jodi",
+     "expected_times": 0.89,
+     "chance": 0.42,
+     "really_times": 1.55,
+     "month_before_times": 0.8
+    },
+    {
+     "topic": "attitude",
+     "expected_times": 0.97,
+     "chance": 0.47,
+     "really_times": 1.19,
+     "month_before_times": 0.83
+    }
+   ]
+  },
+  "biggest topics now": {
+   "grew": 7,
+   "above_today": 8,
+   "in_top_tenth": 0,
+   "growth": -0.06518534428489406,
+   "growth_vs_today": -0.04628257662013979,
+   "picks": [
+    {
+     "topic": "recipe",
+     "expected_times": 0.96,
+     "chance": 0.27,
+     "really_times": 0.95,
+     "month_before_times": 1.0
+    },
+    {
+     "topic": "mobile",
+     "expected_times": 0.97,
+     "chance": 0.31,
+     "really_times": 0.99,
+     "month_before_times": 0.97
+    },
+    {
+     "topic": "make",
+     "expected_times": 0.98,
+     "chance": 0.33,
+     "really_times": 0.89,
+     "month_before_times": 1.05
+    },
+    {
+     "topic": "song",
+     "expected_times": 0.98,
+     "chance": 0.31,
+     "really_times": 1.03,
+     "month_before_times": 0.89
+    },
+    {
+     "topic": "free",
+     "expected_times": 1.0,
+     "chance": 0.44,
+     "really_times": 1.02,
+     "month_before_times": 0.9
+    },
+    {
+     "topic": "movie",
+     "expected_times": 0.98,
+     "chance": 0.26,
+     "really_times": 1.04,
+     "month_before_times": 0.97
+    },
+    {
+     "topic": "easy",
+     "expected_times": 0.95,
+     "chance": 0.25,
+     "really_times": 0.92,
+     "month_before_times": 0.99
+    },
+    {
+     "topic": "home",
+     "expected_times": 0.97,
+     "chance": 0.31,
+     "really_times": 1.06,
+     "month_before_times": 1.11
+    },
+    {
+     "topic": "pro",
+     "expected_times": 0.94,
+     "chance": 0.25,
+     "really_times": 1.07,
+     "month_before_times": 1.34
+    },
+    {
+     "topic": "update",
+     "expected_times": 0.98,
+     "chance": 0.39,
+     "really_times": 0.99,
+     "month_before_times": 1.01
+    },
+    {
+     "topic": "app",
+     "expected_times": 0.96,
+     "chance": 0.31,
+     "really_times": 0.98,
+     "month_before_times": 1.04
+    },
+    {
+     "topic": "singh",
+     "expected_times": 0.97,
+     "chance": 0.28,
+     "really_times": 1.05,
+     "month_before_times": 0.96
+    },
+    {
+     "topic": "online",
+     "expected_times": 0.93,
+     "chance": 0.22,
+     "really_times": 0.91,
+     "month_before_times": 1.07
+    },
+    {
+     "topic": "price",
+     "expected_times": 0.95,
+     "chance": 0.3,
+     "really_times": 0.89,
+     "month_before_times": 1.06
+    },
+    {
+     "topic": "unboxing",
+     "expected_times": 0.95,
+     "chance": 0.32,
+     "really_times": 0.8,
+     "month_before_times": 1.08
+    },
+    {
+     "topic": "look",
+     "expected_times": 0.97,
+     "chance": 0.3,
+     "really_times": 0.98,
+     "month_before_times": 0.98
+    },
+    {
+     "topic": "launch",
+     "expected_times": 0.98,
+     "chance": 0.36,
+     "really_times": 1.1,
+     "month_before_times": 0.86
+    },
+    {
+     "topic": "show",
+     "expected_times": 0.93,
+     "chance": 0.21,
+     "really_times": 0.92,
+     "month_before_times": 1.09
+    },
+    {
+     "topic": "funny",
+     "expected_times": 0.94,
+     "chance": 0.29,
+     "really_times": 0.95,
+     "month_before_times": 1.13
+    },
+    {
+     "topic": "exam",
+     "expected_times": 0.87,
+     "chance": 0.15,
+     "really_times": 0.68,
+     "month_before_times": 1.27
+    }
+   ]
+  },
+  "any topic": {
+   "grew": 5,
+   "above_today": 9,
+   "in_top_tenth": 2,
+   "growth": -0.5656762068736984,
+   "growth_vs_today": -0.4236434515021548,
+   "picks": [
+    {
+     "topic": "indians",
+     "expected_times": 1.24,
+     "chance": 0.52,
+     "really_times": 1.79,
+     "month_before_times": 1.44
+    },
+    {
+     "topic": "decision",
+     "expected_times": 1.0,
+     "chance": 0.52,
+     "really_times": 1.15,
+     "month_before_times": 0.86
+    },
+    {
+     "topic": "match",
+     "expected_times": 0.96,
+     "chance": 0.33,
+     "really_times": 1.42,
+     "month_before_times": 1.27
+    },
+    {
+     "topic": "kriti sanon",
+     "expected_times": 0.28,
+     "chance": 0.08,
+     "really_times": 0.27,
+     "month_before_times": 1.52
+    },
+    {
+     "topic": "dixit",
+     "expected_times": 0.72,
+     "chance": 0.23,
+     "really_times": 0.82,
+     "month_before_times": 1.29
+    },
+    {
+     "topic": "बदला",
+     "expected_times": 0.5,
+     "chance": 0.06,
+     "really_times": 0.43,
+     "month_before_times": 1.7
+    },
+    {
+     "topic": "खाने",
+     "expected_times": 0.94,
+     "chance": 0.39,
+     "really_times": 0.93,
+     "month_before_times": 0.85
+    },
+    {
+     "topic": "major",
+     "expected_times": 0.91,
+     "chance": 0.34,
+     "really_times": 0.8,
+     "month_before_times": 1.33
+    },
+    {
+     "topic": "stream",
+     "expected_times": 0.91,
+     "chance": 0.25,
+     "really_times": 1.1,
+     "month_before_times": 1.17
+    },
+    {
+     "topic": "theatre",
+     "expected_times": 0.81,
+     "chance": 0.22,
+     "really_times": 0.82,
+     "month_before_times": 0.68
+    },
+    {
+     "topic": "खुलासा",
+     "expected_times": 0.92,
+     "chance": 0.4,
+     "really_times": 1.08,
+     "month_before_times": 1.04
+    },
+    {
+     "topic": "सम्मान",
+     "expected_times": 0.72,
+     "chance": 0.18,
+     "really_times": 0.58,
+     "month_before_times": 1.35
+    },
+    {
+     "topic": "dance performance",
+     "expected_times": 0.91,
+     "chance": 0.39,
+     "really_times": 0.86,
+     "month_before_times": 0.74
+    },
+    {
+     "topic": "happy women",
+     "expected_times": 0.07,
+     "chance": 0.02,
+     "really_times": 0.05,
+     "month_before_times": 18.6
+    },
+    {
+     "topic": "चाय",
+     "expected_times": 0.77,
+     "chance": 0.19,
+     "really_times": 0.99,
+     "month_before_times": 0.71
+    },
+    {
+     "topic": "helicopter",
+     "expected_times": 0.77,
+     "chance": 0.25,
+     "really_times": 0.78,
+     "month_before_times": 1.14
+    },
+    {
+     "topic": "nawazuddin siddiqui",
+     "expected_times": 0.76,
+     "chance": 0.33,
+     "really_times": 0.24,
+     "month_before_times": 0.75
+    },
+    {
+     "topic": "vegetable",
+     "expected_times": 0.87,
+     "chance": 0.29,
+     "really_times": 0.61,
+     "month_before_times": 0.8
+    },
+    {
+     "topic": "child",
+     "expected_times": 0.96,
+     "chance": 0.47,
+     "really_times": 0.95,
+     "month_before_times": 0.89
+    },
+    {
+     "topic": "taking",
+     "expected_times": 0.97,
+     "chance": 0.47,
+     "really_times": 0.66,
+     "month_before_times": 0.9
+    }
+   ]
+  }
+ },
+ "rank_link": {
+  "trend scout": 0.47137383427820073,
+  "last month's growth": -0.15871000075034683
+ },
+ "chance": [
+  [
+   0.06,
+   0.02,
+   183
+  ],
+  [
+   0.16,
+   0.13,
+   418
+  ],
+  [
+   0.25,
+   0.2,
+   614
+  ],
+  [
+   0.35,
+   0.34,
+   775
+  ],
+  [
+   0.44,
+   0.39,
+   580
+  ],
+  [
+   0.54,
+   0.46,
+   179
+  ],
+  [
+   0.7,
+   0.7,
+   20
+  ]
+ ]
+}

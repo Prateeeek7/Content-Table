@@ -1,0 +1,103 @@
+{
+ "today": "2019-03-15",
+ "round": "gpt-oss-120b_2019-03-15_plain.jsonl",
+ "creators": 240,
+ "later_posts": 5513,
+ "asked": 240,
+ "no_usable_answer": 0,
+ "unusable_replies": 0,
+ "tokens": 163635,
+ "llm_multiplier_in_hindsight": 0.76,
+ "error": {
+  "model": {
+   "typical_miss_times": 3.03,
+   "model_error_smaller_by": 0.0,
+   "range_95": [
+    0.0,
+    0.0
+   ],
+   "model_closer_for": 0.0
+  },
+  "llm": {
+   "typical_miss_times": 3.3,
+   "model_error_smaller_by": 0.071,
+   "range_95": [
+    0.043,
+    0.1
+   ],
+   "model_closer_for": 0.588
+  },
+  "usual": {
+   "typical_miss_times": 3.36,
+   "model_error_smaller_by": 0.084,
+   "range_95": [
+    0.049,
+    0.118
+   ],
+   "model_closer_for": 0.6
+  },
+  "recent_average": {
+   "typical_miss_times": 3.69,
+   "model_error_smaller_by": 0.15,
+   "range_95": [
+    0.099,
+    0.2
+   ],
+   "model_closer_for": 0.65
+  },
+  "followers_only": {
+   "typical_miss_times": 4.82,
+   "model_error_smaller_by": 0.294,
+   "range_95": [
+    0.244,
+    0.342
+   ],
+   "model_closer_for": 0.725
+  },
+  "llm, best single correction in hindsight": {
+   "typical_miss_times": 3.22,
+   "model_error_smaller_by": 0.052,
+   "range_95": [
+    0.027,
+    0.077
+   ],
+   "model_closer_for": 0.588
+  },
+  "model and llm averaged": {
+   "typical_miss_times": 3.12,
+   "model_error_smaller_by": 0.025,
+   "range_95": [
+    0.01,
+    0.04
+   ],
+   "model_closer_for": 0.542
+  }
+ },
+ "range": {
+  "model": {
+   "held": 0.808,
+   "typical_width_times": 32.2
+  },
+  "llm": {
+   "held": 0.561,
+   "typical_width_times": 10.9
+  }
+ },
+ "picks": {
+  "model": {
+   "views_vs_most_followed": 2.88,
+   "model_wins": 0.0,
+   "model_gain": 0.0
+  },
+  "llm": {
+   "views_vs_most_followed": 2.58,
+   "model_wins": 0.825,
+   "model_gain": 0.086
+  },
+  "usual": {
+   "views_vs_most_followed": 2.82,
+   "model_wins": 0.69,
+   "model_gain": 0.019
+  }
+ }
+}

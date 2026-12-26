@@ -1,0 +1,5 @@
+3619 channels. Rebuilt / real, on the day:
+  channel total                                middle 1.01, typical miss x1.03, within 25%: 92%
+  gain in the last 91 days                     middle 0.95, typical miss x1.08, within 25%: 80%
+  gain in the last 28 days                     middle 0.93, typical miss x1.11, within 25%: 76%
+  channel total if we just used autumn views   middle 1.25, typical miss x1.27, within 25%: 46%

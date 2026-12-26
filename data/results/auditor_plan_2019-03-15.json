@@ -1,0 +1,67 @@
+{
+  "today": "2019-03-15",
+  "shortlists": 600,
+  "forecast_inflated_times": {
+    "views bought": 2.35,
+    "views and likes bought": 2.34
+  },
+  "fakes_caught": {
+    "views bought": 0.665,
+    "views and likes bought": 0.143
+  },
+  "no_fakes": {
+    "ignore the flag": 0.0,
+    "trust 70%": 0.001,
+    "trust half": -0.002,
+    "trust 30%": -0.01,
+    "remove": -0.029
+  },
+  "kinds": {
+    "views bought": {
+      "truth known": 0.0,
+      "ignore the flag": {
+        "views": -0.03,
+        "money_to_fakes": 0.223
+      },
+      "trust 70%": {
+        "views": -0.015,
+        "money_to_fakes": 0.191
+      },
+      "trust half": {
+        "views": -0.01,
+        "money_to_fakes": 0.165
+      },
+      "trust 30%": {
+        "views": -0.009,
+        "money_to_fakes": 0.13
+      },
+      "remove": {
+        "views": -0.065,
+        "money_to_fakes": 0.063
+      }
+    },
+    "views and likes bought": {
+      "truth known": 0.0,
+      "ignore the flag": {
+        "views": -0.029,
+        "money_to_fakes": 0.222
+      },
+      "trust 70%": {
+        "views": -0.026,
+        "money_to_fakes": 0.215
+      },
+      "trust half": {
+        "views": -0.026,
+        "money_to_fakes": 0.207
+      },
+      "trust 30%": {
+        "views": -0.029,
+        "money_to_fakes": 0.192
+      },
+      "remove": {
+        "views": -0.076,
+        "money_to_fakes": 0.155
+      }
+    }
+  }
+}

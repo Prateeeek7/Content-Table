@@ -20,7 +20,7 @@ section:last-child { break-after: auto; }
 h1 { font: 600 62px/.9 var(--print); margin: 0; } h2 { font: 600 22px/1 var(--print); margin: 12px 0 5px; } h2.big { font-size: 30px; margin: 0 0 6px; border-bottom: 3px double var(--form); padding-bottom: 1px; } * + h2.big { margin-top: 20px; }
 h3 { font: 600 18px/1.05 var(--print); margin: 12px 0 3px; } p { margin: 0 0 8px; } ul { margin: 0 0 5px; padding-left: 14px; } li { margin-bottom: 4px; } li::marker { color: var(--form); }
 b { font-weight: 600; } code { font: 12px/1 ui-monospace, Menlo, monospace; }
-.kick { font: 600 15px/1 var(--print); color: var(--form); margin: 0 0 7px; } .lead { font: 600 21px/1.2 var(--print); margin: 7px 0 11px; max-width: 160mm; } .lead2 { font-size: 15px; margin-bottom: 8px; }
+.kick { font: 600 15px/1 var(--print); color: var(--form); margin: 0 0 7px; } .lead { font: 600 21px/1.2 var(--print); margin: 7px 0 11px; max-width: 160mm; } .links { display: flex; gap: 11mm; font: 600 17px/1.2 var(--print); color: var(--soft); margin: 0 0 13px; } .links a { color: var(--pen); text-underline-offset: 3px; margin-left: 4px; } .lead2 { font-size: 15px; margin-bottom: 8px; }
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; } .cols > div > :first-child { margin-top: 0; } .p1 .cols { margin-top: 14px; font-size: 14.6px; }
 figure { margin: 0; } figure img { width: 100%; display: block; } figcaption { font-size: 12.4px; line-height: 1.35; color: var(--soft); margin-top: 5px; }
 table { width: 100%; border-collapse: collapse; margin: 5px 0 8px; } th { font: 600 15.5px/1.1 var(--print); text-align: left; border-bottom: 2px solid var(--ink); padding: 3px 8px 1px 0; } td { border-bottom: 1px solid var(--rule); padding: 3px 8px 3px 0; vertical-align: top; }

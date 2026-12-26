@@ -4,6 +4,7 @@
 
 ![The plan for a sunscreen goal with ten lakh rupees](report/pictures/desktop-plan.png)
 
+- **Try it live:** https://on-the-table.prateeeek7.workers.dev
 - **Report:** [five pages, PDF](report/On%20the%20Table%20-%20report.pdf)
 - **How it works:** [SYSTEM.md](SYSTEM.md)
 - **Demo video:** [two minutes, with voice and captions](video/on-the-table-demo.mp4)

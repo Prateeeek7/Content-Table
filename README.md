@@ -105,6 +105,6 @@ npx wrangler secret put GROQ_API_KEY
 
 ## Data and names
 
-Posts: [YouNiverse](https://github.com/epfl-dlab/YouNiverse) by Ribeiro and West (CC BY 4.0), its raw version. Daily view counts: [Zenodo 14602718](https://zenodo.org/records/14602718) (CC BY 4.0). Fonts: Khand, Mukta and Kalam (Open Font License, see `site/fonts/LICENCES.txt`). The voice in the video is a computer voice, [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0).
+Posts: [YouNiverse](https://github.com/epfl-dlab/YouNiverse) by Ribeiro and West (CC BY 4.0), its raw version. Daily view counts: [Zenodo 14602718](https://zenodo.org/records/14602718) (CC BY 4.0). Fonts: Khand, Mukta and Kalam (Open Font License, see `site/fonts/LICENCES.txt`).
 
 Creators appear only as “Travel 06”. Their names, channel ids and titles are not in this repository. Unusual numbers are something to check, not an accusation. Prices, brands and campaigns are assumed.
